@@ -1,41 +1,28 @@
-#  GTA Chetos — Guía de Trucos para GTA: The Trilogy (Nintendo Switch)
+# GTA Chetos — Cheats para GTA Trilogy (Nintendo Switch)
 
-Aplicación móvil nativa para Android desarrollada con **Kotlin** y **Jetpack Compose** que reúne el catálogo completo de trucos y combinaciones de botones para **Grand Theft Auto: The Trilogy – The Definitive Edition** en Nintendo Switch, traducidos al español y disponibles 100 % sin conexión a internet.
+Aplicación Android desarrollada en **Kotlin y Jetpack Compose** para consultar y guardar combinaciones de trucos de **Grand Theft Auto: The Trilogy – The Definitive Edition** (*GTA III*, *Vice City* y *San Andreas*) en **Nintendo Switch**, con funcionamiento sin conexión y filtro de búsqueda en tiempo real.
 
----
+## Características principales
+* **Selección por juego:** Acceso directo a *Grand Theft Auto: San Andreas*, *Grand Theft Auto: Vice City* y *Grand Theft Auto III* (*The Definitive Edition*) desde la pantalla principal.
+* **Combinaciones de botones visuales:** Tarjetas claras con la secuencia de botones de Nintendo Switch (`L`, `ZL`, `R`, `ZR` y cruceta direccional) y descripción del efecto de cada truco.
+* **Trucos guardados (`Saved Cheats`):** Marca y reúne tus trucos favoritos con el botón `+` / marca verde para consultarlos rápido.
+* **Buscador en tiempo real:** Filtra trucos y paquetes al instante escribiendo palabras clave como `pack` o el nombre del efecto.
+* **Idioma y tema:** Menú lateral con cambio de idioma (`English` / `Español`) y modo oscuro (`Dark`).
 
-##  Características principales
+## Capturas de pantalla
 
-* **Catálogo completo de la trilogía:** Trucos organizados para *Grand Theft Auto III*, *Grand Theft Auto: Vice City* y *Grand Theft Auto: San Andreas*.
-* **Traducido al español:** Nombres, categorías y descripciones claras en español junto con la secuencia exacta de botones para Nintendo Switch.
-* **Búsqueda instantánea en tiempo real:** Filtra trucos por nombre, efecto o combinación de botones mientras escribes, sin distinguir entre mayúsculas y minúsculas.
-* **Funcionamiento 100 % Offline:** Todos los datos están integrados localmente en la aplicación; no requiere conexión a internet ni permisos especiales.
-* **Tema Claro y Tema Oscuro:** Soporte dinámico que se adapta automáticamente a la configuración del sistema Android mediante Material Design 3.
-* **Interfaz fluida y responsiva:** Optimizada con `LazyColumn` y ajuste automático a bordes de pantalla (`Edge-to-Edge`) y teclado virtual (`imePadding`).
+| Portada / Ícono (`imagen1.png`) | Selección de juegos (`imagen4.png`) |
+| :---: | :---: |
+| ![Portada de GTA Chetos](imagen1.png) | ![Selección de juegos en GTA Chetos](imagen4.png) |
 
----
+| Búsqueda de trucos (`imagen2.png`) | Trucos guardados (`imagen3.png`) |
+| :---: | :---: |
+| ![Buscador de trucos](imagen2.png) | ![Lista de trucos guardados](imagen3.png) |
 
-## Tecnologías y arquitectura
+| Trucos en español (`imagen5.png`) | Menú lateral (`imagen6.png`) |
+| :---: | :---: |
+| ![Trucos de GTA San Andreas en español](imagen5.png) | ![Menú lateral con idioma y tema](imagen6.png) |
 
-* **Lenguaje:** Kotlin
-* **Interfaz de usuario:** Jetpack Compose & Material 3
-* **Arquitectura de datos:** Modelos inmutables (`data class`) y colecciones estáticas en memoria para acceso instantáneo.
-* **Entorno de desarrollo:** Android Studio & Gradle (Kotlin DSL)
-
----
-
-##  Estructura del proyecto
-
-```text
-app/src/main/
-├── java/com/example/gtatrilogycheats/
-│   ├── MainActivity.kt          # Pantalla principal, buscador en tiempo real y lista de trucos
-│   └── ui/theme/
-│       ├── Color.kt             # Paleta de colores personalizada
-│       ├── Theme.kt             # Configuración de modo claro y modo oscuro
-│       └── Type.kt              # Estilos tipográficos
-└── res/
-    ├── drawable/                # Portadas e imágenes de cada título de la trilogía
-    ├── mipmap-*/                # Íconos adaptativos de la aplicación
-    └── values/
-        └── strings.xml          # Cadenas de texto y nombre oficial de la app
+## Descarga e instalación
+1. Ve a la sección **Releases** de este repositorio y descarga **`cheatsgtatrilogy.apk`** desde la versión marcada como **Latest**.
+2. Instala el archivo `.apk` en tu dispositivo Android (habilitando *Instalar apps desconocidas* si tu sistema lo solicita).
